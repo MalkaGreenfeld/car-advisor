@@ -248,6 +248,20 @@ def test_the_instructions_list_every_occupation_of_the_table_between_the_rules_a
     assert instructions.index("Occupations in the table") < instructions.index("State of this")
 
 
+def test_the_instructions_ask_openly_and_list_the_occupations_only_after_an_unclear_answer(
+    deps: AdvisorDeps,
+) -> None:
+    advisor, script = scripted_advisor(say("ok"))
+
+    run(advisor, deps)
+
+    [request] = script.requests
+    instructions = request.instructions or ""
+    first_ask = instructions.index("ask for it openly and do not show the entries")
+    unclear_answer = instructions.index("show the entries one per line")
+    assert first_ask < unclear_answer
+
+
 def test_the_state_is_read_again_before_every_request_of_a_run(deps: AdvisorDeps) -> None:
     saving = call("update_profile", changes=BASICS)
     advisor, script = scripted_advisor(saving, say("ok"))
