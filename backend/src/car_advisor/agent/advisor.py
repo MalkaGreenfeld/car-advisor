@@ -384,10 +384,13 @@ def occupations_instruction(ctx: RunContext[AdvisorDeps]) -> str:
                 "When the employee's words clearly name one entry, also in the other gender, save "
                 "the occupation with update_profile under the exact name of that entry. Do not "
                 "pick an entry because its job sounds similar.",
-                "When the words could fit several entries, or none of them clearly, show the "
-                "entries one per line and ask which one is the employee's, then save the name of "
-                "the entry the employee picks. Only if the employee says that none is theirs, "
-                "save the employee's own words, so that the question goes to the representative.",
+                "When you ask for the occupation for the first time, ask for it openly and do not "
+                "show the entries: the employee may name one without help.",
+                "When the employee's answer could fit several entries, or none of them clearly, "
+                "show the entries one per line and ask which one is the employee's, then save the "
+                "name of the entry the employee picks. Only if the employee says that none is "
+                "theirs, save the employee's own words, so that the question goes to the "
+                "representative.",
                 "Never choose an entry for the employee, and never say what an entry allows: only "
                 "check_eligibility decides.",
             ),
