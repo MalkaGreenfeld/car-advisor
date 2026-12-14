@@ -122,7 +122,7 @@ UNKNOWN_PROFILE_FIELD = "שדה לא מוכר."
 
 # Why a change of the employee to the group is refused: the group follows from the occupation, and
 # only an answer of Transport_Rep sets another one (Req 9.20, 11.2).
-GROUP_FROM_OCCUPATION = "קבוצת הזכאות נקבעת לפי העיסוק, ורק נציג/ת התחבורה יכול/ה לשנות אותה."
+GROUP_FROM_OCCUPATION = "קבוצת הזכאות נקבעת לפי העיסוק, ורק נציג/ת החברה יכול/ה לשנות אותה."
 
 # What a car search lacks when it is rejected (Req 2.13), keyed by the name of the query parameter.
 SEARCH_INPUT_REQUIRED: Mapping[str, str] = {

@@ -42,15 +42,15 @@ export const employeeCopy = {
         label: 'מספר ילדים עד גיל 23',
         hint: 'קובע זכאות למסלול ברוכת ילדים.',
       },
-      display_name: { label: 'שם', hint: 'יוצג לנציג התחבורה בשאלות שנשלחות אליו.' },
+      display_name: { label: 'שם', hint: 'יוצג לנציג החברה בשאלות שנשלחות אליו.' },
     },
     // The group is shown read-only: it follows from the occupation, or the representative set it.
     group: {
       label: 'קבוצת זכאות',
       fromOccupation: 'לפי העיסוק',
-      fromRepresentative: 'נקבעה על ידי נציג התחבורה',
+      fromRepresentative: 'נקבעה על ידי נציג החברה',
       unknown: 'תיקבע לפי העיסוק',
-      hint: 'אי אפשר לשנות את הקבוצה כאן. אם היא שגויה, אפשר לבקש מהיועץ לפנות לנציג התחבורה.',
+      hint: 'אי אפשר לשנות את הקבוצה כאן. אם היא שגויה, אפשר לבקש מהיועץ לפנות לנציג החברה.',
     },
     choices: {
       noAnswer: 'לא נבחר',
