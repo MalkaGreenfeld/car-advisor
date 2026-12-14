@@ -1,6 +1,6 @@
 export const repCopy = {
   page: {
-    title: 'שאלות לנציג התחבורה',
+    title: 'שאלות לנציג החברה',
     home: 'חזרה לדף הבית',
     refresh: 'רענון',
     retry: 'נסו שוב',

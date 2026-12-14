@@ -68,12 +68,12 @@ export const comparisonCopy = {
   participationSource: {
     employee: 'לפי העובד',
     catalog: 'לפי הקטלוג',
-    representative: 'לפי נציג התחבורה',
+    representative: 'לפי נציג החברה',
   },
   awaitingRep: 'ממתין לאישור הנציג',
   // Under the table, while a column shows the catalog's participation (Req 6.26).
   catalogParticipationNote:
-    'ההשתתפות ברכב חדש מוצגת לפי הקטלוג. הסכום הסופי נקבע מול נציג התחבורה.',
+    'ההשתתפות ברכב חדש מוצגת לפי הקטלוג. הסכום הסופי נקבע מול נציג החברה.',
   effectiveFrom: 'בתוקף מתאריך',
   // The strip above the chat, which sums up the comparison and opens the full table.
   summary: {

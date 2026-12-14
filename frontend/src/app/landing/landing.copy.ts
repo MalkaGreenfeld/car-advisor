@@ -6,7 +6,7 @@ export const landingCopy = {
     description: 'שיחה עם היועץ, עדכון נתונים והשוואה בין חלופות.',
   },
   rep: {
-    title: 'נציג תחבורה',
+    title: 'נציג החברה',
     description: 'צפייה בשאלות שנשלחו על ידי היועץ ומענה עליהן.',
   },
 } as const;
